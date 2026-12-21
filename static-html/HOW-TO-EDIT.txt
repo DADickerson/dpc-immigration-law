@@ -1,0 +1,51 @@
+dePaz Cabrera Immigration Law - HOW TO EDIT
+===========================================
+Every page is a plain .html file. Open it in a text editor (VS Code, Notepad++...),
+change the words, save, refresh the browser.
+
+PAGES
+-----
+index.html            Home - "How can we help?" with links to the two practice areas
+index-family.html     Landing page: Family-based immigration
+index-v2.html         Landing page: Family - "Keep Your Family Together" version
+index-employee.html   Landing page: Employment-based immigration / work authorization
+index-hero.html       Landing page: Employment - dark full-photo hero version
+contact.html          Schedule a Consultation (form, phone, address, directions)
+espanol.html          Spanish page (text written for this site - have the firm review it)
+
+The four index-*.html files are campaign landing pages (good for ads). Pick the
+versions you want to use; the others can stay as alternates.
+
+FINDING THINGS
+--------------
+- Search for  Lorem ipsum  to find everything that still needs real content:
+  employment-client reviews, office hours, and the disclaimer wording in the footer.
+- Each section starts with a comment like  <!-- Reviews  - use those to find your way.
+
+BUTTONS / LINKS
+---------------
+- All "Schedule a Consultation" buttons go to contact.html. On the landing pages they
+  add ?type=family or ?type=employment so the form's "What do you need help with?"
+  is already chosen. contact.html?lang=es picks Spanish as the preferred language.
+- "Download the guide" opens the PDF in /images (25-DEPCAB ... 5 Things ... PDF_v2.pdf).
+- English / Espanol links are in the header of every page.
+
+CONTACT FORM
+------------
+It needs a form service to actually send email (Formspree, Netlify Forms, etc.).
+Put the service address in  action=""  on  <form id="consult-form">  in contact.html.
+Until then it only shows a thank-you message.
+
+STYLES
+------
+css/layout.css = original design.  Fixed: two stray quote marks in it were breaking
+every rule after them - the Gotham fonts and all phone/tablet layouts never loaded.
+css/site.css   = additions from this clean-up (header language links, footer, new pages,
+dark-hero readability, phone fixes).
+js/site.js     = footer year + contact form helpers.
+
+ORIGINAL FILES
+--------------
+This static-html folder is a complete, stand-alone copy of the site. The original
+WordPress theme (DPC-immigration-law/app/public/wp-content/themes/Immigration-law)
+was left untouched.

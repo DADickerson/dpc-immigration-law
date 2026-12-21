@@ -1,0 +1,1655 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "{{page:index}}",
+            "image": {
+                "$img": "images/imm-law-logo.png",
+                "alt": "dePaz Cabrera Immigration Law"
+            },
+            "links": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "English",
+                            "url": "{{page:index}}"
+                        }
+                    },
+                    "css_class": "lang-link is-current",
+                    "lang": "en"
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Español",
+                            "url": "{{page:espanol}}"
+                        }
+                    },
+                    "css_class": "lang-link",
+                    "lang": "es"
+                }
+            ],
+            "link_url_2": "{{page:contact}}",
+            "text": "<span class=\"\" style=\"font-family:var(--secondary-font); \"><b>SCHEDULE A CONSULTATION</b></span>"
+        },
+        "footer": {
+            "link_url": "{{page:index}}",
+            "image": {
+                "$img": "images/logo-footer.png",
+                "alt": "dePaz Cabrera Immigration Law"
+            },
+            "text": "<a href=\"https://www.google.com/maps/search/?api=1&amp;query=4400+NW+23rd+Avenue+Suite+D+Gainesville+FL+32606\" target=\"_blank\" rel=\"noopener\">4400 NW 23rd Avenue, Suite D, Gainesville, FL 32606</a><br> <a href=\"tel:+13523783634\">(352) 378-3634</a><br> <a href=\"mailto:info@352immigration.com\">info@352immigration.com</a>",
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Family Immigration",
+                            "url": "{{page:index-family}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Employment Immigration",
+                            "url": "{{page:index-employee}}"
+                        }
+                    }
+                }
+            ],
+            "items_2": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Free Guide",
+                            "url": "{{asset:images/25-DEPCAB%20Website_Search%20Campaign%20-%205%20Things%20Downloadable%20PDF_v2.pdf}}"
+                        }
+                    }
+                }
+            ],
+            "items_3": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Schedule a Consultation",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                }
+            ],
+            "items_4": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Español",
+                            "url": "{{page:espanol}}"
+                        }
+                    }
+                }
+            ],
+            "text_2": "The information on this website is for general information only and is not legal advice. Contacting us does not create an attorney&ndash;client relationship. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.",
+            "text_3": "Copyright &copy;",
+            "text_4": "2025",
+            "text_5": ". dePaz Cabrera Immigration Law, formerly George &amp; Cabrera Immigration Attorneys PLLC. All rights reserved."
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "dePaz Cabrera Immigration Law helps families and workers in Gainesville, Florida with family-based and employment-based immigration.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero",
+                    "background_image": {
+                        "$img": "images/section-image.jpg",
+                        "alt": ""
+                    },
+                    "text": "Immigration Attorney in Gainesville, Florida",
+                    "heading": "<b>Clear Guidance Through<br class=\"uk-visible@s\"> U.S. Immigration</b>",
+                    "text_2": "Whether you are bringing your family together or securing the right to work in the United States, dePaz Cabrera Immigration Law <span style=\"color:#0af;\">guides you through every step</span> so nothing is missed.",
+                    "link_url": "{{page:contact}}",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "how_can_we_help_you",
+                    "heading": "How Can We Help You?",
+                    "items": [
+                        {
+                            "link_url": "{{page:index-family}}",
+                            "image": {
+                                "$img": "images/hero-v2.png",
+                                "alt": "A smiling multi-generation family"
+                            },
+                            "heading": "Family-Based Immigration",
+                            "text": "<p>Petitions for spouses, children, parents and siblings, adjustment of status, consular processing and waivers &mdash; so your family can stay together in the United States.</p>",
+                            "text_2": "Learn more"
+                        },
+                        {
+                            "link_url": "{{page:index-employee}}",
+                            "image": {
+                                "$img": "images/hero-v1.jpg",
+                                "alt": "A new employee shaking hands"
+                            },
+                            "heading": "Employment-Based Immigration",
+                            "text": "<p>Work authorization and work visas for individuals and the employers who hire them &mdash; so time isn&rsquo;t wasted and careers move forward.</p>",
+                            "text_2": "Learn more"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "section_list_support",
+                    "heading": "Your Family Matters to Us",
+                    "text": "The uncertainty of whether your family will be together or separated is something no one should have to face alone. Your case is personal to us because we know how important family is. We’re deeply invested in a successful outcome for you and your family.",
+                    "link_url": "{{page:contact}}",
+                    "text_2": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "Laura dePaz Cabrera is Vice President of the <a href=\"https://www.aila.org/\" target=\"_blank\" rel=\"noopener\" style=\"color:#C1EAFF; text-decoration: underline;\">American Immigration Lawyers Association, Central Florida Chapter</a>."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "dePaz Cabrera only practices immigration law and serves clients seeking immigration legal help."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "reviews",
+                    "heading": "What Our Clients Say",
+                    "items": [
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Fue una fantástica experiencia el poder llevar el caso de mi esposa y mi hija. La abogada Laura y su equipo hicieron un maravilloso trabajo llenando y enviado la documentación apropiada al servicio de inmigración de los Estados Unidos y ahora tendré a mi familia conmigo en Florida.</p> <p>GRACIAS ABOGADA LAURA POR SU APOYO Y PROFESIONALISMO.</p>",
+                            "text_2": "- José Molinero"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Estamos muy agradecidos por el apoyo y acompañamiento de la abogada durante este proceso, sin su ayuda no hubiéramos podido sacar adelante este sueño de vivir en los Estados Unidos, recomendada 100%.</p>",
+                            "text_2": "- Alexander Giraldo"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>En nuestro proceso para obtener nuestra residencia americana, la Abogada Laura Cabrera fue una pieza fundamental para obtenerla mostrando en todo momento su calidad humana y profesional, siempre estuvo allí apoyándonos. La recomiendo totalmente, nunca te dejara solo hasta llevarte a esa codiciada meta como lo es la residencia americana. Gracias a usted Dra. Laura y a su eficiente equipo ¡Dios les bendiga siempre!</p>",
+                            "text_2": "- Juan Pasquier Garay"
+                        }
+                    ],
+                    "link_url": "{{page:contact}}",
+                    "text": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "guide",
+                    "heading": "Get Legal Residency with Confidence and Clarity",
+                    "image": {
+                        "$img": "images/signature-section.jpg",
+                        "alt": "Your Image"
+                    },
+                    "text": "Our firm is committed to lighting the way forward. It’s easy to feel lost with so many rules, forms, and agencies involved. By working with you one-on-one, we can guide you through each application step, answer questions, and address your concerns. You can trust that your case is in experienced (and compassionate) hands.",
+                    "image_2": {
+                        "$img": "images/laura-signature.png",
+                        "alt": "signature"
+                    },
+                    "text_2": "<b>LAURA DEPAZ CABRERA, FOUNDING PARTNER</b>",
+                    "link_url": "{{page:contact}}",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "download",
+                    "css_class": "uk-section",
+                    "style": "background-color:#293543; padding: 40px 0;",
+                    "image": {
+                        "$img": "images/5-things.png",
+                        "alt": "Cover of the free guide: 5 Things That Will Derail Your Immigration Application"
+                    },
+                    "heading": "Download the Free Guide",
+                    "text": "Are you prepared to take the next step toward achieving legal status in the U.S.? Take a look at our guide, <span style=\"color: #0af;\">“The 5 Things That Will Derail Your Immigration Application,”</span> to understand common mistakes that slow down the immigration process.",
+                    "link_url": "{{asset:images/25-DEPCAB%20Website_Search%20Campaign%20-%205%20Things%20Downloadable%20PDF_v2.pdf}}",
+                    "text_2": "<span><b>DOWNLOAD THE GUIDE</b></span>"
+                }
+            ]
+        },
+        "contact": {
+            "title": "Schedule a Consultation",
+            "slug": "contact",
+            "type": "page",
+            "excerpt": "Schedule a consultation with dePaz Cabrera Immigration Law in Gainesville, Florida. Find our phone number, address and directions.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "contact_section",
+                    "text": "Schedule a Consultation",
+                    "heading": "<b>Let&rsquo;s Talk About Your Case</b>",
+                    "text_2": "Tell us a little about your situation and our team will contact you to set up a consultation. <span style=\"color:#0af;\">Hablamos espa&ntilde;ol.</span>",
+                    "text_3": "Thank you &mdash; we received your request and will contact you soon. / Gracias &mdash; nos comunicaremos con usted pronto.",
+                    "image": {
+                        "$img": "images/logo-footer.png",
+                        "alt": "dePaz Cabrera Immigration Law"
+                    },
+                    "items": [
+                        {
+                            "uk_icon": "icon: receiver",
+                            "link": {
+                                "$link": {
+                                    "title": "(352) 378-3634",
+                                    "url": "tel:+13523783634"
+                                }
+                            }
+                        },
+                        {
+                            "uk_icon": "icon: mail",
+                            "link": {
+                                "$link": {
+                                    "title": "info@352immigration.com",
+                                    "url": "mailto:info@352immigration.com"
+                                }
+                            }
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "link_url": "https://www.google.com/maps/search/?api=1&query=4400+NW+23rd+Avenue+Suite+D+Gainesville+FL+32606",
+                            "text": "4400 NW 23rd Avenue, Suite D<br>Gainesville, FL 32606"
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "text": "Hours coming soon"
+                        }
+                    ],
+                    "link_url": "https://www.google.com/maps/dir/?api=1&destination=4400+NW+23rd+Avenue+Suite+D+Gainesville+FL+32606",
+                    "text_4": "<span><b>GET DIRECTIONS</b></span>",
+                    "image_2": {
+                        "$img": "images/5-things.png",
+                        "alt": "Cover of the free guide"
+                    },
+                    "text_5": "Free guide",
+                    "text_6": "<p>&ldquo;5 Things That Will Derail Your Immigration Application&rdquo;</p>",
+                    "link_url_2": "{{asset:images/25-DEPCAB%20Website_Search%20Campaign%20-%205%20Things%20Downloadable%20PDF_v2.pdf}}",
+                    "text_7": "Download the PDF"
+                },
+                {
+                    "acf_fc_layout": "section_list_support",
+                    "heading": "Your Family Matters to Us",
+                    "text": "The uncertainty of whether your family will be together or separated is something no one should have to face alone. Your case is personal to us because we know how important family is. We’re deeply invested in a successful outcome for you and your family.",
+                    "link_url": "tel:+13523783634",
+                    "text_2": "<span><b>CALL (352) 378-3634</b></span>",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "Laura dePaz Cabrera is Vice President of the <a href=\"https://www.aila.org/\" target=\"_blank\" rel=\"noopener\" style=\"color:#C1EAFF; text-decoration: underline;\">American Immigration Lawyers Association, Central Florida Chapter</a>."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "dePaz Cabrera only practices immigration law and serves clients seeking immigration legal help."
+                        }
+                    ]
+                }
+            ]
+        },
+        "espanol": {
+            "title": "Abogada de Inmigración en Gainesville, FL",
+            "slug": "espanol",
+            "type": "page",
+            "excerpt": "dePaz Cabrera Immigration Law ayuda a familias y trabajadores en Gainesville, Florida con sus casos de inmigración.",
+            "hide_header": true,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "header",
+                    "link_url": "{{page:index}}",
+                    "image": {
+                        "$img": "images/imm-law-logo.png",
+                        "alt": "dePaz Cabrera Immigration Law"
+                    },
+                    "links": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "English",
+                                    "url": "{{page:index}}"
+                                }
+                            },
+                            "css_class": "lang-link",
+                            "lang": "en"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Español",
+                                    "url": "{{page:espanol}}"
+                                }
+                            },
+                            "css_class": "lang-link is-current",
+                            "lang": "es"
+                        }
+                    ],
+                    "link_url_2": "{{page:contact}}?lang=es",
+                    "css_class": "uk-button uk-nav-button",
+                    "text": "<span class=\"\" style=\"font-family:var(--secondary-font); \"><b>PROGRAME UNA CONSULTA</b></span>"
+                },
+                {
+                    "acf_fc_layout": "hero",
+                    "background_image": {
+                        "$img": "images/section-image.jpg",
+                        "alt": ""
+                    },
+                    "text": "Abogada de Inmigraci&oacute;n en Gainesville, Florida",
+                    "heading": "<b>Le Guiamos en Cada Paso<br class=\"uk-visible@s\"> de Su Proceso de Inmigraci&oacute;n</b>",
+                    "text_2": "Ya sea para reunir a su familia o para obtener permiso de trabajo en los Estados Unidos, <span style=\"color:#0af;\">le ofrecemos un plan claro</span> y atenci&oacute;n personal. Hablamos espa&ntilde;ol.",
+                    "link_url": "{{page:contact}}?lang=es",
+                    "text_3": "<span><b>PROGRAME UNA CONSULTA</b></span>"
+                },
+                {
+                    "acf_fc_layout": "grid_icons",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/icon1-v2.svg",
+                                "alt": ""
+                            },
+                            "heading": "Asesor&iacute;a legal personalizada",
+                            "text": "Escuchamos su historia y le damos un plan claro para su caso."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon2-v2.svg",
+                                "alt": ""
+                            },
+                            "heading": "Evite errores en su solicitud",
+                            "text": "Peque&ntilde;os errores pueden causar retrasos o negaciones. Revisamos cada detalle."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon3-v2.svg",
+                                "alt": ""
+                            },
+                            "heading": "Al d&iacute;a con los cambios de la ley",
+                            "text": "Las pol&iacute;ticas de inmigraci&oacute;n cambian r&aacute;pido; nosotros le mantenemos informado."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "services",
+                    "heading": "&iquest;C&oacute;mo Podemos Ayudarle?",
+                    "items": [
+                        {
+                            "heading": "Inmigraci&oacute;n Familiar",
+                            "text": "<p>Peticiones para c&oacute;nyuges, hijos, padres y hermanos, ajuste de estatus, procesamiento consular y perdones (waivers).</p>"
+                        },
+                        {
+                            "heading": "Inmigraci&oacute;n por Empleo",
+                            "text": "<p>Permisos de trabajo y visas de trabajo para personas y para los empleadores que las contratan.</p>"
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?lang=es",
+                    "text": "<span><b>PROGRAME UNA CONSULTA</b></span>"
+                },
+                {
+                    "acf_fc_layout": "reviews",
+                    "heading": "Lo Que Dicen Nuestros Clientes",
+                    "items": [
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Fue una fantástica experiencia el poder llevar el caso de mi esposa y mi hija. La abogada Laura y su equipo hicieron un maravilloso trabajo llenando y enviado la documentación apropiada al servicio de inmigración de los Estados Unidos y ahora tendré a mi familia conmigo en Florida.</p> <p>GRACIAS ABOGADA LAURA POR SU APOYO Y PROFESIONALISMO.</p>",
+                            "text_2": "- José Molinero"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Estamos muy agradecidos por el apoyo y acompañamiento de la abogada durante este proceso, sin su ayuda no hubiéramos podido sacar adelante este sueño de vivir en los Estados Unidos, recomendada 100%.</p>",
+                            "text_2": "- Alexander Giraldo"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>En nuestro proceso para obtener nuestra residencia americana, la Abogada Laura Cabrera fue una pieza fundamental para obtenerla mostrando en todo momento su calidad humana y profesional, siempre estuvo allí apoyándonos. La recomiendo totalmente, nunca te dejara solo hasta llevarte a esa codiciada meta como lo es la residencia americana. Gracias a usted Dra. Laura y a su eficiente equipo ¡Dios les bendiga siempre!</p>",
+                            "text_2": "- Juan Pasquier Garay"
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?lang=es",
+                    "text": "<span><b>PROGRAME UNA CONSULTA</b></span>"
+                },
+                {
+                    "acf_fc_layout": "section_list_support",
+                    "heading": "Su Familia Nos Importa",
+                    "text": "Nadie deber&iacute;a enfrentar solo la incertidumbre de no saber si su familia estar&aacute; junta. Su caso es personal para nosotros porque sabemos lo importante que es la familia, y estamos comprometidos con un resultado exitoso para usted y los suyos.",
+                    "link_url": "{{page:contact}}?lang=es",
+                    "text_2": "<span><b>PROGRAME UNA CONSULTA</b></span>",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "Laura dePaz Cabrera es Vicepresidenta de la <a href=\"https://www.aila.org/\" target=\"_blank\" rel=\"noopener\" style=\"color:#C1EAFF; text-decoration: underline;\">American Immigration Lawyers Association, Cap&iacute;tulo Central de Florida</a>."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "dePaz Cabrera se dedica exclusivamente al derecho de inmigraci&oacute;n."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "guide_english_only",
+                    "image": {
+                        "$img": "images/5-things.png",
+                        "alt": "Portada de la guía gratuita"
+                    },
+                    "heading": "Descargue la Gu&iacute;a Gratuita",
+                    "text": "Conozca los errores m&aacute;s comunes que retrasan las solicitudes de inmigraci&oacute;n en nuestra gu&iacute;a <span style=\"color: #0af;\">&ldquo;5 Things That Will Derail Your Immigration Application&rdquo;</span> (disponible en ingl&eacute;s).",
+                    "link_url": "{{asset:images/25-DEPCAB%20Website_Search%20Campaign%20-%205%20Things%20Downloadable%20PDF_v2.pdf}}",
+                    "text_2": "<span><b>DESCARGAR LA GU&Iacute;A</b></span>"
+                }
+            ]
+        },
+        "index-employee": {
+            "title": "Employment-Based Immigration Attorney",
+            "slug": "index-employee",
+            "type": "page",
+            "excerpt": "Employment-based immigration and work authorization help for workers and employers from dePaz Cabrera Immigration Law in Gainesville, Florida.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "desktop",
+                    "text": "Job Offer Secured. Now, Let’s Obtain Work Clearance.",
+                    "heading": "<b>An Attorney to Help You Secure Authorization to Work in the U.S.</b>",
+                    "text_2": "Navigate the paperwork, wait times, and confusing laws with clarity. DePaz Cabrera<span style=\"color:#0af;\"> guides employers and individuals through the complexities of employment-based immigration.</span>Don’t waste time—move your career forward.",
+                    "link_url": "{{page:contact}}?type=employment",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "image": {
+                        "$img": "images/hero-v1.jpg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "tablet",
+                    "text": "Job Offer Secured. Now, Let’s Obtain Work Clearance.",
+                    "heading": "<b>An Attorney to Help You Secure Authorization to Work in the U.S.</b>",
+                    "text_2": "Navigate the paperwork, wait times, and confusing laws with clarity. DePaz Cabrera<span style=\"color:#0af;\"> guides employers and individuals through the complexities of employment-based immigration.</span>Don’t waste time—move your career forward.",
+                    "link_url": "{{page:contact}}?type=employment",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "image": {
+                        "$img": "images/hero-v1.jpg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "mobile",
+                    "text": "Job Offer Secured. Now, Let’s Obtain Work Clearance.",
+                    "heading": "<b>An Attorney to Help You Secure Authorization to Work in the U.S.</b>",
+                    "css_class": "uk-text-light uk-margin-large-top uk-width-5-6@m",
+                    "text_2": "Navigate the paperwork, wait times, and confusing laws with clarity. DePaz Cabrera<span style=\"color:#0af;\"> guides employers and individuals through the complexities of employment-based immigration.</span>Don’t waste time—move your career forward.",
+                    "link_url": "{{page:contact}}?type=employment",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "image": {
+                        "$img": "images/hero-v1.jpg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "grid_icons_2",
+                    "image": {
+                        "$img": "images/icon-1.svg",
+                        "alt": ""
+                    },
+                    "text": "Save Time,<br /> Reduce Stress",
+                    "text_2": "The immigration process is time intensive, you’ll want to do it right the first time.",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/icon-2.svg",
+                                "alt": ""
+                            },
+                            "text": "Clear Guidance Through Rapid Policy Change",
+                            "text_2": "We take a hands-on, personal approach to guide you through each step."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon-3.svg",
+                                "alt": ""
+                            },
+                            "text": "Trusted by Leading Companies and Individuals",
+                            "text_2": "We’ve successfully helped highly-skilled professionals at Fortune 500 companies."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "overwhelmed_by_the_changes_to",
+                    "background_image": {
+                        "$img": "images/section-image.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Overwhelmed By The Changes To Immigration Law?",
+                    "text": "Immigration policies can change rapidly and the process is complex. We want you to be able to take the next step in your career without complication.<span style=\"color:#0af;\"> That’s why our firm exclusively focuses on immigration cases.</span> So that we can help our clients move forward.",
+                    "link_url": "{{page:contact}}?type=employment",
+                    "text_2": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "grid_cards_iii",
+                    "heading": "Our Process",
+                    "cards": [
+                        {
+                            "css_class": "uk-card background-card uk-card-body",
+                            "image": {
+                                "$img": "images/number-1.png",
+                                "alt": "Number 1"
+                            },
+                            "css_class_2": "uk-text-lead icon-space uk-width-5-6@m",
+                            "style": "color:#0af;",
+                            "text": "Schedule a Consultation",
+                            "text_2": "No more guesswork. We start by learning your situation, listening to your needs, and providing the experienced advice you deserve."
+                        },
+                        {
+                            "css_class": "uk-card background-card uk-card-body",
+                            "image": {
+                                "$img": "images/number-2.png",
+                                "alt": "Number 2"
+                            },
+                            "css_class_2": "uk-text-lead icon-space uk-width-5-6@m",
+                            "style": "color:#0af;",
+                            "text": "Receive a Personalized Legal Strategy",
+                            "text_2": "Every case is unique. An attorney provides a hands-on, personal approach and specific strategy for your situation and walks you through the entire process."
+                        },
+                        {
+                            "css_class": "uk-card background-card uk-card-body",
+                            "image": {
+                                "$img": "images/number-3.png",
+                                "alt": "Number 3"
+                            },
+                            "css_class_2": "uk-text-lead icon-space uk-width-5-6@m",
+                            "style": "color:#0af;",
+                            "text": "Obtain Legal Status To Work In The U.S.",
+                            "text_2": "Our success rate proves our ability to help you obtain the legal status needed to work in the U.S., so you can focus on what really matters—your career."
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?type=employment",
+                    "text": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "section_list_support_2",
+                    "heading": "We Understand You Need Support. The Immigration Process is Complex.",
+                    "text": "Don’t get lost in the process. Work one-on-one with an attorney to ensure your next step is clear.",
+                    "link_url": "{{page:contact}}?type=employment",
+                    "text_2": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "Successfully Obtained Work Clearance For Employees At Fortune 500 Companies"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "We Limit Our Caseload So That Every Case Gets The Attention They Need"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "A One-On-One Approach to Give You A Quality Experience"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "reviews_2",
+                    "heading": "How We’ve Helped Others Just Like You",
+                    "items": [
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis.</p>",
+                            "text_2": "- Client Name"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                            "text_2": "- Client Name, Company"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                            "text_2": "- Client Name"
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?type=employment",
+                    "text": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "guide_2",
+                    "heading": "We Guide You Through Every Step",
+                    "image": {
+                        "$img": "images/guide.jpg",
+                        "alt": "Your Image"
+                    },
+                    "text": "We’ve successfully navigated more than 500 clients nationwide through the process. From individuals to Fortune 500 companies, our track record speaks for itself. We’ve earned the trust of those who rely on us to guide them to successful U.S. employment clearance.",
+                    "text_2": "You can rest assured that every detail will be handled with care and precision. From scheduling a consultation to submitting your paperwork, we guide you through each step, making sure nothing is missed.",
+                    "image_2": {
+                        "$img": "images/laura-signature.png",
+                        "alt": "signature"
+                    },
+                    "text_3": "<b>LAURA DEPAZ CABRERA, FOUNDING PARTNER</b>",
+                    "link_url": "{{page:contact}}?type=employment",
+                    "text_4": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "download",
+                    "css_class": "uk-section background-card",
+                    "style": "padding: 40px 0;",
+                    "image": {
+                        "$img": "images/5-things.png",
+                        "alt": "Cover of the free guide: 5 Things That Will Derail Your Immigration Application"
+                    },
+                    "heading": "Download the Free Guide",
+                    "text": "Download our free guide, <span style=\"color: #0af;\">“The 5 Things That Will Derail Your Immigration Application,”</span> to learn how to avoid the most common mistakes that slow down the process.",
+                    "link_url": "{{asset:images/25-DEPCAB%20Website_Search%20Campaign%20-%205%20Things%20Downloadable%20PDF_v2.pdf}}",
+                    "text_2": "<span><b>DOWNLOAD THE GUIDE</b></span>"
+                },
+                {
+                    "acf_fc_layout": "answers_to_q_s",
+                    "heading": "Answers to Your Questions",
+                    "items": [
+                        {
+                            "heading": "How long does the immigration process take?",
+                            "text": "The time it takes to complete the immigration process, or H1B Visa for employment, varies depending on your specific situation. Our experienced legal team is here to guide you and streamline the process to help minimize delays and avoid common mistakes that lead to delays or denials."
+                        },
+                        {
+                            "heading": "What documents will I need?",
+                            "text": "The specific documents required will depend on your visa type and the details of your situation. Typically, you will need proof of your job offer, identification documents, and employment eligibility forms. Don’t worry—we’ll walk you through exactly what you need to submit and help you gather everything required for a smooth application process."
+                        },
+                        {
+                            "heading": "What if there are delays?",
+                            "text": "If there are delays, we’ll be there to guide you. While some delays are unavoidable due to processing times, our legal team works to minimize the chances of delays by ensuring all forms are filled out accurately and submitted on time. Should any issues arise, we’ll work quickly to address them and keep your application on track."
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?type=employment",
+                    "text": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                }
+            ]
+        },
+        "index-family": {
+            "title": "Family-Based Immigration Attorney",
+            "slug": "index-family",
+            "type": "page",
+            "excerpt": "Family-based immigration help from dePaz Cabrera Immigration Law in Gainesville, Florida, for families applying to live together in the United States.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "desktop_2",
+                    "text": "Immigration Attorney in Gainesville, Florida",
+                    "heading": "<b>Family-Based<br /> Immigration<br /> Legal Support</b>",
+                    "text_2": "You want your loved ones with you always—without the fear of being denied, delayed, or confused throughout the whole immigration process. <span style=\"color:#0af;\">You deserve peace of mind and a clear, guided path </span>to help your family stay together in the United States.",
+                    "link_url": "{{page:contact}}?type=family",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "image": {
+                        "$img": "images/hero-v2.png",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "tablet_2",
+                    "text": "Immigration Attorney in Gainesville, Florida",
+                    "heading": "Family-Based<br /> Immigration<br /> Legal Support",
+                    "text_2": "You want your loved ones with you always—without the fear of being denied, delayed, or confused throughout the whole immigration process. <span style=\"color:#0af;\">You deserve peace of mind and a clear, guided path </span>to help your family stay together in the United States.",
+                    "link_url": "{{page:contact}}?type=family",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "image": {
+                        "$img": "images/hero-v2.png",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "mobile",
+                    "text": "Immigration Attorney in Gainesville, Florida",
+                    "heading": "Family-Based<br /> Immigration<br /> Legal Support",
+                    "css_class": "uk-text-light uk-width-3-4@m",
+                    "text_2": "You want your loved ones with you always—without the fear of being denied, delayed, or confused throughout the whole immigration process. <span style=\"color:#0af;\">You deserve peace of mind and a clear, guided path </span>to help your family stay together in the United States.",
+                    "link_url": "{{page:contact}}?type=family",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "image": {
+                        "$img": "images/hero-v2.png",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "grid_icons_3",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/icon1-v2.svg",
+                                "alt": ""
+                            },
+                            "text": "Personalized Legal Guidance"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon2-v2.svg",
+                                "alt": ""
+                            },
+                            "text": "Minimize Application Mistakes"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon3-v2.svg",
+                                "alt": ""
+                            },
+                            "text": "Avoid Mistakes Through Policy Changes"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "navigate_the_immigration_process",
+                    "background_image": {
+                        "$img": "images/section-imgv2.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Navigate the Immigration Process with Ease",
+                    "text": "Family-based U.S. immigration law can feel overwhelming, especially with rapid changes in policy. There’s paperwork, long wait times, and the worry of uncertain outcomes.<span style=\"color:#0af;\"> Even small errors in your petition can lead to delays—or even denials—</span>that may separate you from your loved ones.",
+                    "text_2": "The dePaz & Cabrera team will<span style=\"color:#0af;\"> guide you every step of the way.</span> We can give you a clear plan to move forward with confidence."
+                },
+                {
+                    "acf_fc_layout": "grid_cards_iii",
+                    "heading": "Our Process for Family-Based Immigration",
+                    "cards": [
+                        {
+                            "css_class": "uk-card uk-background-card uk-card-body",
+                            "image": {
+                                "$img": "images/number-1.png",
+                                "alt": "Number 1"
+                            },
+                            "css_class_2": "uk-text-lead icon-space",
+                            "style": "color:#fff;",
+                            "text": "Schedule a <br />Consultation",
+                            "text_2": "We start by listening to your story. Whether you’re working through an adjustment of status, a complicated consular process or a high-stakes waiver application."
+                        },
+                        {
+                            "css_class": "uk-card uk-background-card uk-card-body",
+                            "image": {
+                                "$img": "images/number-2.png",
+                                "alt": "Number 2"
+                            },
+                            "css_class_2": "uk-text-lead icon-space",
+                            "style": "color:#fff;",
+                            "text": "Receive Step-by-Step Guidance",
+                            "text_2": "Next, we’ll create a step-by-step plan for your immigration case. You’ll know exactly what to do, when to do it, and how to avoid mistakes."
+                        },
+                        {
+                            "css_class": "uk-card uk-background-card uk-card-body",
+                            "image": {
+                                "$img": "images/number-3.png",
+                                "alt": "Number 3"
+                            },
+                            "css_class_2": "uk-text-lead icon-space",
+                            "style": "color:#fff;",
+                            "text": "Find Permanent<br /> Family Unity",
+                            "text_2": "Now, build the life you dreamed of without the fear of separation."
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?type=family",
+                    "text": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "section_list_support",
+                    "heading": "Your Family Matters to Us",
+                    "text": "The uncertainty of whether your family will be together or separated is something no one should have to face alone. Your case is personal to us because we know how important family is. We’re deeply invested in a successful outcome for you and your family.",
+                    "link_url": "{{page:contact}}?type=family",
+                    "text_2": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "Laura dePaz Cabrera is Vice President of the <a href=\"https://www.aila.org/\" target=\"_blank\" rel=\"noopener\" style=\"color:#C1EAFF; text-decoration: underline;\">American Immigration Lawyers Association, Central Florida Chapter</a>."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "dePaz Cabrera only practices immigration law and serves clients seeking immigration legal help."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "reviews",
+                    "heading": "What Our Clients Say",
+                    "items": [
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Fue una fantástica experiencia el poder llevar el caso de mi esposa y mi hija. La abogada Laura y su equipo hicieron un maravilloso trabajo llenando y enviado la documentación apropiada al servicio de inmigración de los Estados Unidos y ahora tendré a mi familia conmigo en Florida.</p> <p>GRACIAS ABOGADA LAURA POR SU APOYO Y PROFESIONALISMO.</p>",
+                            "text_2": "- José Molinero"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Estamos muy agradecidos por el apoyo y acompañamiento de la abogada durante este proceso, sin su ayuda no hubiéramos podido sacar adelante este sueño de vivir en los Estados Unidos, recomendada 100%.</p>",
+                            "text_2": "- Alexander Giraldo"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>En nuestro proceso para obtener nuestra residencia americana, la Abogada Laura Cabrera fue una pieza fundamental para obtenerla mostrando en todo momento su calidad humana y profesional, siempre estuvo allí apoyándonos. La recomiendo totalmente, nunca te dejara solo hasta llevarte a esa codiciada meta como lo es la residencia americana. Gracias a usted Dra. Laura y a su eficiente equipo ¡Dios les bendiga siempre!</p>",
+                            "text_2": "- Juan Pasquier Garay"
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?type=family",
+                    "text": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "guide",
+                    "heading": "Get Legal Residency with Confidence and Clarity",
+                    "image": {
+                        "$img": "images/signature-section.jpg",
+                        "alt": "Your Image"
+                    },
+                    "text": "Our firm is committed to lighting the way forward. It’s easy to feel lost with so many rules, forms, and agencies involved. By working with you one-on-one, we can guide you through each application step, answer questions, and address your concerns. You can trust that your case is in experienced (and compassionate) hands.",
+                    "image_2": {
+                        "$img": "images/laura-signature.png",
+                        "alt": "signature"
+                    },
+                    "text_2": "<b>LAURA DEPAZ CABRERA, FOUNDING PARTNER</b>",
+                    "link_url": "{{page:contact}}?type=family",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "download_2",
+                    "image": {
+                        "$img": "images/5-things.png",
+                        "alt": "Cover of the free guide: 5 Things That Will Derail Your Immigration Application"
+                    },
+                    "heading": "Download the Free Guide",
+                    "text": "Are you prepared to take the next step toward achieving legal status in the U.S.? Take a look at our guide, <span style=\"color: #0af;\">“The 5 Things That Will Derail Your Immigration Application,”</span> to understand common mistakes that slow down the immigration process.",
+                    "link_url": "{{asset:images/25-DEPCAB%20Website_Search%20Campaign%20-%205%20Things%20Downloadable%20PDF_v2.pdf}}",
+                    "text_2": "<span><b>DOWNLOAD THE GUIDE</b></span>"
+                },
+                {
+                    "acf_fc_layout": "answers_to_q_s",
+                    "heading": "Common Questions Families Ask",
+                    "items": [
+                        {
+                            "heading": "How long does it take to process an immigration petition?",
+                            "text": "Timelines vary. During your consultation, we’ll estimate how long your case might take."
+                        },
+                        {
+                            "heading": "What happens if my petition is denied?",
+                            "text": "While we work hard to avoid denials, they can happen. If your application is denied, we’ll guide you through the appeals process and help you try again."
+                        },
+                        {
+                            "heading": "Who is the petitioner in my case?",
+                            "text": "The petitioner is the U.S. citizen or lawful permanent resident (green card holder) sponsoring their family member for immigration. This person is responsible for submitting the necessary paperwork and proving they are eligible to sponsor you."
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?type=family",
+                    "text": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                }
+            ]
+        },
+        "index-hero": {
+            "title": "Work Authorization in the U.S.",
+            "slug": "index-hero",
+            "type": "page",
+            "excerpt": "Get help with work authorization in the United States from dePaz Cabrera Immigration Law in Gainesville, Florida.",
+            "hide_header": true,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "combined_header_and_hero_section",
+                    "link_url": "{{page:index}}",
+                    "image": {
+                        "$img": "images/imm-law-logo.png",
+                        "alt": "dePaz Cabrera Immigration Law"
+                    },
+                    "link_url_2": "{{page:contact}}?type=employment",
+                    "text": "<span class=\"\"><b>SCHEDULE A CONSULTATION</b></span>",
+                    "heading": "We Can Help You Get Ready to Work in the U.S.",
+                    "text_2": "Job Offer Secured.<span style=\"color:#0af;\"> Now, Let’s Obtain Work Clearance.</span>",
+                    "text_3": "The paperwork, the wait times, the confusion—it can all feel like too much. <span style=\"color:#0af;\">We help employers and individuals navigate the complexities of work visas</span>, so that time isn’t wasted and careers move forward.",
+                    "link": {
+                        "$link": {
+                            "title": "Learn More",
+                            "url": "#services"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "grid_icons_4",
+                    "image": {
+                        "$img": "images/icon-1.svg",
+                        "alt": ""
+                    },
+                    "text": "Save Time,<br /> Reduce Stress",
+                    "text_2": "The immigration process is time intensive, you’ll want to do it right the first time.",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/icon-2.svg",
+                                "alt": ""
+                            },
+                            "text": "Clear Guidance Through Rapid Policy Change",
+                            "text_2": "We take a hands-on, personal approach to guide you through each step."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon-3.svg",
+                                "alt": ""
+                            },
+                            "text": "Trusted by Leading Companies and Individuals",
+                            "text_2": "We’ve successfully helped highly-skilled professionals at Fortune 500 companies."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "overwhelmed_by_the_changes_to_2",
+                    "background_image": {
+                        "$img": "images/section-image.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Overwhelmed By The Changes To Immigration Law?",
+                    "text": "Immigration policies can change rapidly and the process is complex. We want you to be able to take the next step in your career without complication.<span style=\"color:#0af;\"> That’s why our firm exclusively focuses on immigration cases.</span> So that we can help our clients move forward."
+                },
+                {
+                    "acf_fc_layout": "grid_cards_iii_2",
+                    "css_class": "uk-section uk-section-primary",
+                    "heading": "Our Process",
+                    "cards": [
+                        {
+                            "css_class": "uk-card muted uk-card-body",
+                            "image": {
+                                "$img": "images/number-1.png",
+                                "alt": "Number 1"
+                            },
+                            "style": "color:#0af;",
+                            "text": "Schedule a Consultation",
+                            "text_2": "The immigration process is time intensive, you’ll want to do it right the first time."
+                        },
+                        {
+                            "css_class": "uk-card muted uk-card-body",
+                            "image": {
+                                "$img": "images/number-2.png",
+                                "alt": "Number 2"
+                            },
+                            "style": "color:#0af;",
+                            "text": "Receive a Personalized Legal Strategy",
+                            "text_2": "We take a hands-on, personal approach to guide you through each step."
+                        },
+                        {
+                            "css_class": "uk-card muted uk-card-body",
+                            "image": {
+                                "$img": "images/number-3.png",
+                                "alt": "Number 3"
+                            },
+                            "style": "color:#0af;",
+                            "text": "Obtain Legal Status To Work<br /> In The U.S.",
+                            "text_2": "We’ve successfully helped highly-skilled professionals at Fortune 500 companies."
+                        }
+                    ],
+                    "link_url": "#services",
+                    "css_class_2": "uk-button uk-button-primary uk-margin-top",
+                    "text": "<span>SCHEDULE A CONSULTATION</span>"
+                },
+                {
+                    "acf_fc_layout": "section_list_support_3",
+                    "heading": "The Support You Need To Navigate The Immigration Process",
+                    "text": "Don’t get lost in the process. We work one-on-one with companies and individuals to ensure your next step is clear.",
+                    "link": {
+                        "$link": {
+                            "title": "SCHEDULE A CONSULTATION",
+                            "url": "#services"
+                        }
+                    },
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "Successfully Obtained Work Clearance For Employees At Fortune 500 Companies"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "We Limit Our Caseload So That Every Case Gets The Attention They Need"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "A One-On-One Approach to Give You A Quality Experience"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "reviews_3",
+                    "heading": "How We’ve Helped Others Just Like You",
+                    "items": [
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis.</p>",
+                            "text_2": "- Client Name"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                            "text_2": "- Client Name, Company"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                            "text_2": "- Client Name"
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "SCHEDULE A CONSULTATION",
+                            "url": "{{page:contact}}?type=employment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "guide_3",
+                    "heading": "We Guide You Through Every Step",
+                    "image": {
+                        "$img": "images/guide.jpg",
+                        "alt": "Your Image"
+                    },
+                    "text": "We’ve successfully navigated more than 500 clients nationwide through the process. From individuals to Fortune 500 companies, our track record speaks for itself. We’ve earned the trust of those who rely on us to guide them to successful U.S. employment clearance.",
+                    "text_2": "You can rest assured that every detail will be handled with care and precision. From scheduling a consultation to submitting your paperwork, we guide you through each step, making sure nothing is missed.",
+                    "link": {
+                        "$link": {
+                            "title": "SCHEDULE A CONSULTATION",
+                            "url": "{{page:contact}}?type=employment"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "download_3",
+                    "image": {
+                        "$img": "images/5-things.png",
+                        "alt": "Cover of the free guide: 5 Things That Will Derail Your Immigration Application"
+                    },
+                    "heading": "Download “5 Things That Will Derail Your Immigration Application”",
+                    "text": "Download our free guide, <span style=\"color: #0af;\">“The 5 Things That Will Derail Your Immigration Application,”</span> to learn how to avoid the most common mistakes that slow down the process.",
+                    "link": {
+                        "$link": {
+                            "title": "Download Now",
+                            "url": "{{asset:images/25-DEPCAB%20Website_Search%20Campaign%20-%205%20Things%20Downloadable%20PDF_v2.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "answers_to_q_s_2",
+                    "heading": "Answers to Your Questions",
+                    "items": [
+                        {
+                            "heading": "How long does the immigration process take?",
+                            "text": "The time it takes to complete the immigration process, or H1B Visa for employment, varies depending on your specific situation. Our experienced legal team is here to guide you and streamline the process to help minimize delays and avoid common mistakes that lead to delays or denials."
+                        },
+                        {
+                            "heading": "What documents will I need?",
+                            "text": "The specific documents required will depend on your visa type and the details of your situation. Typically, you will need proof of your job offer, identification documents, and employment eligibility forms. Don’t worry—we’ll walk you through exactly what you need to submit and help you gather everything required for a smooth application process."
+                        },
+                        {
+                            "heading": "What if there are delays?",
+                            "text": "If there are delays, we’ll be there to guide you. While some delays are unavoidable due to processing times, our legal team works to minimize the chances of delays by ensuring all forms are filled out accurately and submitted on time. Should any issues arise, we’ll work quickly to address them and keep your application on track."
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "SCHEDULE A CONSULTATION",
+                            "url": "{{page:contact}}?type=employment"
+                        }
+                    }
+                }
+            ]
+        },
+        "index-v2": {
+            "title": "Keep Your Family Together",
+            "slug": "index-v2",
+            "type": "page",
+            "excerpt": "Keep your family together with family-based immigration help from dePaz Cabrera Immigration Law in Gainesville, Florida.",
+            "hide_header": true,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "header",
+                    "link_url": "{{page:index}}",
+                    "image": {
+                        "$img": "images/imm-law-logo.png",
+                        "alt": "dePaz Cabrera Immigration Law"
+                    },
+                    "links": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "English",
+                                    "url": "{{page:index-v2}}"
+                                }
+                            },
+                            "css_class": "lang-link is-current",
+                            "lang": "en"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Español",
+                                    "url": "{{page:espanol}}"
+                                }
+                            },
+                            "css_class": "lang-link",
+                            "lang": "es"
+                        }
+                    ],
+                    "link_url_2": "{{page:contact}}?type=family",
+                    "css_class": "uk-button uk-nav-button-v2",
+                    "text": "<span class=\"\"><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "desktop_3",
+                    "heading": "Keep Your <br />Family Together",
+                    "text": "Immigration Attorney in Gainesville, Florida",
+                    "text_2": "You want your loved ones with you always—without the fear of being denied, delayed, or confused throughout the whole immigration process. <span style=\"color:#0af;\">You deserve peace of mind and a clear, guided path </span>to help your family stay together in the United States.",
+                    "link_url": "{{page:contact}}?type=family",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "image": {
+                        "$img": "images/hero-v2.png",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "tablet_3",
+                    "heading": "Keep Your <br />Family Together",
+                    "text": "Immigration Attorney in Gainesville, Florida",
+                    "text_2": "You want your loved ones with you always—without the fear of being denied, delayed, or confused throughout the whole immigration process. <span style=\"color:#0af;\">You deserve peace of mind and a clear, guided path</span> to help your family stay together in the United States.",
+                    "link_url": "{{page:contact}}?type=family",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "image": {
+                        "$img": "images/hero-v2.png",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "mobile_2",
+                    "heading": "Keep Your <br />Family Together",
+                    "text": "Immigration Attorney in Gainesville, Florida",
+                    "text_2": "You want your loved ones with you always—without the fear of being denied, delayed, or confused throughout the whole immigration process. <span style=\"color:#0af;\">You deserve peace of mind and a clear, guided path </span>to help your family stay together in the United States.",
+                    "link_url": "{{page:contact}}?type=family",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "image": {
+                        "$img": "images/hero-v2.png",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "grid_icons_3",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/icon1-v2.svg",
+                                "alt": ""
+                            },
+                            "text": "Personalized Legal Guidance"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon2-v2.svg",
+                                "alt": ""
+                            },
+                            "text": "Avoid Application Mistakes"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon3-v2.svg",
+                                "alt": ""
+                            },
+                            "text": "Avoid Mistakes Through Policy Changes"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "navigate_the_immigration_process",
+                    "background_image": {
+                        "$img": "images/section-imgv2.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Navigate the Immigration Process with Ease",
+                    "text": "Family-based U.S. immigration law can feel overwhelming, especially with rapid changes in policy. There’s paperwork, long wait times, and the worry of uncertain outcomes.<span style=\"color:#0af;\"> Even small errors in your petition can lead to delays—or even denials—</span>that may separate you from your loved ones.",
+                    "text_2": "The dePaz & Cabrera team will<span style=\"color:#0af;\"> guide you every step of the way.</span>We can give you a clear plan to move forward with confidence."
+                },
+                {
+                    "acf_fc_layout": "grid_cards_iii_2",
+                    "css_class": "uk-section uk-section-tri",
+                    "heading": "Our Process for Family-Based Immigration",
+                    "cards": [
+                        {
+                            "css_class": "uk-card uk-background-card uk-card-body",
+                            "image": {
+                                "$img": "images/number-1.png",
+                                "alt": "Number 1"
+                            },
+                            "style": "color:#fff;",
+                            "text": "Schedule a <br />Consultation",
+                            "text_2": "The immigration process is time intensive, you’ll want to do it right the first time."
+                        },
+                        {
+                            "css_class": "uk-card uk-background-card uk-card-body",
+                            "image": {
+                                "$img": "images/number-2.png",
+                                "alt": "Number 2"
+                            },
+                            "style": "color:#fff;",
+                            "text": "Receive Step-by-Step Guidance",
+                            "text_2": "We take a hands-on, personal approach to guide you through each step."
+                        },
+                        {
+                            "css_class": "uk-card uk-background-card uk-card-body",
+                            "image": {
+                                "$img": "images/number-3.png",
+                                "alt": "Number 3"
+                            },
+                            "style": "color:#fff;",
+                            "text": "Find Permanent<br /> Family Unity",
+                            "text_2": "We’ve successfully helped highly-skilled professionals at Fortune 500 companies."
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?type=family",
+                    "css_class_2": "uk-button uk-button-primary-v2 uk-margin-top",
+                    "text": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "section_list_support",
+                    "heading": "Your Family Matters to Us",
+                    "text": "The uncertainty of whether your family will be together or separated is something no one should have to face alone. Your case is personal to us because we know how important family is. We’re deeply invested in a successful outcome for you and your family.",
+                    "link_url": "{{page:contact}}?type=family",
+                    "text_2": "<span><b>SCHEDULE A CONSULTATION</b></span>",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "Laura dePaz Cabrera is Vice President of the <a href=\"https://www.aila.org/\" target=\"_blank\" rel=\"noopener\" style=\"color:#C1EAFF; text-decoration: underline;\">American Immigration Lawyers Association, Central Florida Chapter</a>."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/checkmark.svg",
+                                "alt": ""
+                            },
+                            "text": "dePaz Cabrera only practices immigration law and serves clients seeking immigration legal help."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "reviews",
+                    "heading": "What Our Clients Say",
+                    "items": [
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Fue una fantástica experiencia el poder llevar el caso de mi esposa y mi hija. La abogada Laura y su equipo hicieron un maravilloso trabajo llenando y enviado la documentación apropiada al servicio de inmigración de los Estados Unidos y ahora tendré a mi familia conmigo en Florida.</p> <p>GRACIAS ABOGADA LAURA POR SU APOYO Y PROFESIONALISMO.</p>",
+                            "text_2": "- José Molinero"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>Estamos muy agradecidos por el apoyo y acompañamiento de la abogada durante este proceso, sin su ayuda no hubiéramos podido sacar adelante este sueño de vivir en los Estados Unidos, recomendada 100%.</p>",
+                            "text_2": "- Alexander Giraldo"
+                        },
+                        {
+                            "sub_images": [
+                                {
+                                    "image": {
+                                        "$img": "images/quote-marks.png",
+                                        "alt": ""
+                                    },
+                                    "css_class": "quote-marks"
+                                },
+                                {
+                                    "image": {
+                                        "$img": "images/5star.png",
+                                        "alt": "5 out of 5 stars"
+                                    },
+                                    "css_class": "uk-margin-bottom star-rating"
+                                }
+                            ],
+                            "text": "<p>En nuestro proceso para obtener nuestra residencia americana, la Abogada Laura Cabrera fue una pieza fundamental para obtenerla mostrando en todo momento su calidad humana y profesional, siempre estuvo allí apoyándonos. La recomiendo totalmente, nunca te dejara solo hasta llevarte a esa codiciada meta como lo es la residencia americana. Gracias a usted Dra. Laura y a su eficiente equipo ¡Dios les bendiga siempre!</p>",
+                            "text_2": "- Juan Pasquier Garay"
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?type=family",
+                    "text": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "guide",
+                    "heading": "Get Legal Residency with Confidence and Clarity",
+                    "image": {
+                        "$img": "images/guide.jpg",
+                        "alt": "Your Image"
+                    },
+                    "text": "Our firm is committed to lighting the way forward. It’s easy to feel lost with so many rules, forms, and agencies involved. By working with you one-on-one, we can guide you through each application step, answer questions, and address your concerns. You can trust that your case is in experienced (and compassionate) hands.",
+                    "image_2": {
+                        "$img": "images/laura-signature.png",
+                        "alt": "signature"
+                    },
+                    "text_2": "<b>LAURA DEPAZ CABRERA, FOUNDING PARTNER</b>",
+                    "link_url": "{{page:contact}}?type=family",
+                    "text_3": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                },
+                {
+                    "acf_fc_layout": "download_4",
+                    "image": {
+                        "$img": "images/5-things.png",
+                        "alt": "Cover of the free guide: 5 Things That Will Derail Your Immigration Application"
+                    },
+                    "heading": "Download the Free Guide",
+                    "text": "Are you prepared to take the next step toward achieving legal status in the U.S.? Take a look at our guide, <span style=\"color: #0af;\">“The 5 Things That Will Derail Your Immigration Application,”</span> to understand common mistakes that slow down the immigration process.",
+                    "link_url": "{{asset:images/25-DEPCAB%20Website_Search%20Campaign%20-%205%20Things%20Downloadable%20PDF_v2.pdf}}",
+                    "text_2": "<span><b>DOWNLOAD THE GUIDE</b></span>"
+                },
+                {
+                    "acf_fc_layout": "answers_to_q_s",
+                    "heading": "Common Questions Families Ask",
+                    "items": [
+                        {
+                            "heading": "How long does it take to process an immigration petition?",
+                            "text": "Timelines vary. During your consultation, we’ll estimate how long your case might take."
+                        },
+                        {
+                            "heading": "What happens if my petition is denied?",
+                            "text": "While we work hard to avoid denials, they can happen. If your application is denied, we’ll guide you through the appeals process and help you try again."
+                        },
+                        {
+                            "heading": "Who is the petitioner in my case?",
+                            "text": "The petitioner is the U.S. citizen or lawful permanent resident (green card holder) sponsoring their family member for immigration. This person is responsible for submitting the necessary paperwork and proving they are eligible to sponsor you."
+                        }
+                    ],
+                    "link_url": "{{page:contact}}?type=family",
+                    "text": "<span><b>SCHEDULE A CONSULTATION</b></span>"
+                }
+            ]
+        }
+    }
+}

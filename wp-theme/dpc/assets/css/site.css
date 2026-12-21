@@ -1,0 +1,104 @@
+/* =========================================================
+   dePaz Cabrera - additions & fixes (layout.css is the original design)
+   ========================================================= */
+html, body { overflow-x: hidden; }
+img { max-width: 100%; }
+
+/* ---------- Header language links ---------- */
+.language-links { margin-right: 20px; text-align: left; }
+.language-links .lang-link { display: block; font-size: 16px; font-weight: bold; color: #fff; text-decoration: none; margin-bottom: 5px; font-family: var(--secondary-font); }
+.language-links .lang-link:last-child { margin-bottom: 0; }
+.language-links .lang-link:hover { color: #0af; text-decoration: none; }
+.language-links .lang-link.is-current { color: #0af; }
+
+/* ---------- Footer ---------- */
+.site-footer a { color: #fff; font-size: 1em; }
+.site-footer a:hover { color: #0af; text-decoration: none; }
+.footer-contact { color: #fff; line-height: 1.8; }
+.footer-links { list-style: none; padding: 0; margin: 18px 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 26px; }
+.footer-links a { font-size: .9em; font-weight: bold; letter-spacing: .5px; }
+.footer-disclaimer { color: rgba(255,255,255,.65); font-size: .75em; line-height: 1.6; max-width: 760px; margin: 10px auto; }
+
+/* ---------- Dark "hero" variant (index-hero.html): stop the hero clipping on tablets/phones ---------- */
+.hero-section { height: auto !important; min-height: 600px; display: flex; flex-direction: column; }
+.hero-section .center-content { flex: 1; height: auto !important; padding: 40px 0 60px; }
+.hero-section h1 { color: #0af; }
+@media (max-width: 959px) {
+	.hero-section { min-height: 0; padding: 20px 15px !important; }
+	.hero-section .center-content { padding: 30px 0 40px; }
+	.hero-section h1 { font-size: 2.1em !important; line-height: 1.15 !important; }
+	.hero-variant-header .uk-nav-button { padding: 5px 20px !important; }
+}
+
+/* ---------- New pages: shared hero ---------- */
+.page-hero { position: relative; background-size: cover; background-position: center; padding: 110px 0 120px; border-top: 1px solid #fff; }
+.page-hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(49,66,85,.97) 0%, rgba(49,66,85,.9) 45%, rgba(49,66,85,.55) 100%); }
+.page-hero-eyebrow { color: #0af !important; }
+.page-hero-title { font-size: 3.2em; line-height: 1.1; margin: 10px 0 20px; }
+.page-hero-text { max-width: 620px; }
+@media (max-width: 959px) {
+	.page-hero { padding: 60px 0 70px; }
+	.page-hero-title { font-size: 2.2em; }
+}
+
+/* ---------- Home: path cards ---------- */
+.path-card { display: flex; flex-direction: column; background: #1f4671; border: 1px solid #0af; text-decoration: none !important; transition: transform .25s, box-shadow .25s; }
+.path-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0,0,0,.3); }
+.path-card-img { height: 260px; overflow: hidden; background: #253447; display: flex; align-items: flex-end; justify-content: center; }
+.path-card-img img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.path-card-body { padding: 26px 28px 28px; flex: 1; display: flex; flex-direction: column; }
+.path-card-body h3 { color: #0af; font-size: 1.6em; margin: 0 0 12px; }
+.path-card-body p { color: #fff; flex: 1; }
+.path-card-link { color: #0af; font-weight: bold; font-family: var(--secondary-font); text-transform: uppercase; letter-spacing: 1px; font-size: .85em; }
+
+/* ---------- Contact ---------- */
+.contact-section { padding-top: 70px; padding-bottom: 80px; }
+.consult-form { margin-top: 25px !important; }
+.consult-label { display: block; color: #fff; font-family: var(--secondary-font); font-size: .85em; font-weight: bold; letter-spacing: .5px; margin-bottom: 6px; }
+.consult-form .uk-input, .consult-form .uk-select, .consult-form .uk-textarea { background: #253447; border: 1px solid rgba(255,255,255,.35); color: #fff; font-family: var(--secondary-font); }
+.consult-form .uk-input:focus, .consult-form .uk-select:focus, .consult-form .uk-textarea:focus { border-color: #0af; background: #22303f; color: #fff; }
+.consult-form .uk-select option { color: #000; }
+.consult-consent { color: #fff; font-size: .9em; font-family: var(--secondary-font); display: flex; gap: 10px; align-items: flex-start; }
+.consult-consent .uk-checkbox { margin-top: 3px; flex: none; background-color: transparent; border-color: rgba(255,255,255,.6); }
+.consult-form button.uk-button-primary-v2 { cursor: pointer; border: 0; }
+.consult-thanks { color: #0af; font-weight: bold; margin-top: 16px; }
+.contact-card { background: #1f4671; padding: 30px; margin-bottom: 25px; }
+.contact-card-logo { width: 170px; margin-bottom: 15px; }
+.contact-list { list-style: none; padding: 0; margin: 0 0 15px; }
+.contact-list li { display: flex; gap: 12px; color: #fff; margin-bottom: 14px; line-height: 1.5; font-family: var(--secondary-font); }
+.contact-list li > span[uk-icon] { color: #0af; margin-top: 2px; flex: none; }
+.contact-list a { color: #fff; font-size: 1em; }
+.contact-list a:hover { color: #0af; text-decoration: none; }
+.contact-guide { display: flex; gap: 20px; align-items: center; background: #293543; }
+.contact-guide img { width: 90px; flex: none; }
+.contact-guide p { color: #fff; margin: 0 0 6px; }
+.contact-guide .contact-guide-title { color: #0af; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; font-size: .8em; }
+.contact-guide a { color: #0af; font-weight: bold; }
+
+/* ---------- Español ---------- */
+.es-icon { width: 110px; height: 110px; }
+.es-feature-title { color: #0af; font-size: 1.35em; margin: 18px 0 10px; }
+.es-service { background: #314255; border: 1px solid #0af; padding: 28px; }
+.es-service h3 { color: #0af; font-size: 1.5em; margin: 0 0 10px; }
+.es-service p { color: #fff; }
+
+/* ---------- Phone tidy-ups on the landing pages ---------- */
+@media (max-width: 639px) {
+	.uk-button-primary-v2, .uk-nav-button { white-space: normal; line-height: 1.4 !important; }
+	.language-links { margin-right: 12px; }
+}
+
+/* phone/tablet hero headlines bold, like the desktop versions */
+h1.uk-text-light { font-weight: 700; }
+/* dark hero variant: darken the photo so the text reads on small screens */
+.hero-section { isolation: isolate; }
+.hero-section::before { content: ''; position: absolute; inset: 0; background: rgba(20, 24, 30, .35); z-index: -1; }
+.hero-section .uk-text-lead { color: #fff !important; }
+.hero-section::before { background: rgba(20, 24, 30, .5); }
+@media (min-width: 960px) { .hero-section h1 { font-size: 3em; line-height: 1.1; } .hero-section .center-content > div { max-width: 720px !important; } }
+@media (max-width: 959px) { .hero-section::before { background: rgba(20, 24, 30, .72); } }
+@media (max-width: 639px) { .uk-nav-button span, .uk-button-primary-v2 span { line-height: 1.35 !important; display: inline-block; padding: 4px 0; } }
+@media (max-width: 639px) { .header .uk-nav-button { padding: 10px 16px !important; line-height: 1.3 !important; } .header .uk-nav-button span { padding: 0; } }
+
+/* landing-page desktop hero: grow with the text instead of clipping the button (960-1300px) */
+.uk-section-tri.uk-visible\@m[style*="height: 600px"] { height: auto !important; min-height: 600px; padding: 40px 0 !important; }
